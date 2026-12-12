@@ -20,6 +20,7 @@ on:
   push:
     branches:
       - 'master'
+      - 'ci-cache-verify'
   pull_request:
     branches:
       - 'master'
